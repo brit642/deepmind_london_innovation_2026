@@ -1,0 +1,7 @@
+# Ignore the invitation script and email list
+invite.sh
+emails.txt
+
+# Ignore OS-generated files
+.DS_Store
+Thumbs.db
